@@ -1,0 +1,22 @@
+code,name,city,country,lat,lon
+DEL,Indira Gandhi Intl,Delhi,India,28.5562,77.1
+BOM,Chhatrapati Shivaji Maharaj Intl,Mumbai,India,19.0896,72.8656
+BLR,Kempegowda Intl,Bengaluru,India,13.1986,77.7066
+MAA,Chennai Intl,Chennai,India,12.9941,80.1709
+CCU,Netaji Subhas Chandra Bose Intl,Kolkata,India,22.6547,88.4467
+HYD,Rajiv Gandhi Intl,Hyderabad,India,17.2403,78.4294
+IXC,Chandigarh Intl,Chandigarh,India,30.6735,76.7885
+ATQ,Sri Guru Ram Dass Jee Intl,Amritsar,India,31.7096,74.7973
+GOI,Goa Intl,Goa,India,15.3808,73.8314
+COK,Cochin Intl,Kochi,India,10.152,76.4019
+DXB,Dubai Intl,Dubai,UAE,25.2532,55.3657
+DOH,Hamad Intl,Doha,Qatar,25.2731,51.6081
+LHR,Heathrow,London,UK,51.47,-0.4543
+FRA,Frankfurt,Frankfurt,Germany,50.0379,8.5622
+MAD,Adolfo Suarez Madrid-Barajas,Madrid,Spain,40.4983,-3.5676
+SIN,Changi,Singapore,Singapore,1.3644,103.9915
+BKK,Suvarnabhumi,Bangkok,Thailand,13.69,100.7501
+JFK,John F. Kennedy Intl,New York,USA,40.6413,-73.7781
+SFO,San Francisco Intl,San Francisco,USA,37.6213,-122.379
+IAH,George Bush Intercontinental,Houston,USA,29.9902,-95.3368
+MEX,Benito Juarez Intl,Mexico City,Mexico,19.4361,-99.0719
